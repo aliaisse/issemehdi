@@ -4,11 +4,11 @@ title: "Research"
 permalink: /research/
 redirect_from:
   - /publications/
-description: "Research by Ali Isse (Mehdi) on nuclear proliferation and counterproliferation, coercive diplomacy, and international security: dissertation, forthcoming work, papers under review, and works in progress."
+description: "Research by Ali Isse on nuclear proliferation and counterproliferation, coercive diplomacy, and international security: dissertation, forthcoming work, papers under review, and works in progress."
 ---
 {%- assign research = site.data.research -%}
-<section class="dissertation" aria-labelledby="dissertation-heading">
-  <h2 id="dissertation-heading" class="section-label">Dissertation</h2>
+<section aria-labelledby="dissertation-heading">
+  <h2 id="dissertation-heading">Dissertation</h2>
   <p class="dissertation__title">{{ research.dissertation.title }}</p>
   <p class="dissertation__summary">{{ research.dissertation.summary }}</p>
 </section>
@@ -23,3 +23,5 @@ description: "Research by Ali Isse (Mehdi) on nuclear proliferation and counterp
   </ul>
 </section>
 {% endfor %}
+
+<p class="page__see-also">Conference presentations and invited talks are listed on the <a href="{{ '/talks/' | relative_url }}">Talks</a> page.</p>

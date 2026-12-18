@@ -1,9 +1,9 @@
 # ---------- Site basics ---------- 
 locale: "en-US"
-title: "Ali Isse (Mehdi)"
+title: "Ali Isse"
 title_separator: "-"
-name: "Ali Isse (Mehdi)"
-description: "Ali Isse (Mehdi) is a Ph.D. candidate in Security Studies & International Relations at Princeton University's School of Public and International Affairs, working on nuclear proliferation and counterproliferation, coercive diplomacy, international security, and U.S. foreign policy."
+name: "Ali Isse"
+description: "Ali Isse is a Ph.D. candidate in Security Studies & International Relations at Princeton University's School of Public and International Affairs, working on nuclear proliferation and counterproliferation, coercive diplomacy, international security, and U.S. foreign policy."
 url: "https://aliaisse.com"
 baseurl: "/issemehdi"
 repository: "aliaisse/issemehdi"
@@ -16,7 +16,7 @@ repository: "aliaisse/issemehdi"
 # ---------- Author (single author) ----------
 # Used by the feed and by legacy template pages.
 author:
-  name: "Ali Isse (Mehdi)"
+  name: "Ali Isse"
   avatar: "https://aliaisse.com/issemehdi/mehdi.jpg"
   bio: "Ph.D. Candidate. School of Public and International Affairs. Princeton University"
   location: "Princeton, NJ"
@@ -147,7 +147,7 @@ include:
   - _pages
   - files
 exclude:
-  - cv.pdf # CV hidden from the site for now; remove this line to publish it again
+  - cv.pdf # Old CV, not published or linked; an updated PDF will replace it
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache

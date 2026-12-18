@@ -1,4 +1,5 @@
-// Mobile menu: toggles the main navigation below the header breakpoint.
+// Mobile menu: below the header breakpoint the MENU button shows and hides
+// the navigation as a vertical list. Without JavaScript the links stay visible.
 (function () {
   var toggle = document.querySelector(".nav-toggle");
   var nav = document.getElementById("site-nav");
@@ -13,6 +14,11 @@
     setOpen(toggle.getAttribute("aria-expanded") !== "true");
   });
 
+  // Close when a page is chosen (also covers choosing the current page).
+  nav.addEventListener("click", function (event) {
+    if (event.target.closest("a")) setOpen(false);
+  });
+
   document.addEventListener("keydown", function (event) {
     if (event.key === "Escape" && nav.classList.contains("is-open")) {
       setOpen(false);
@@ -25,4 +31,7 @@
       setOpen(false);
     }
   });
+
+  // Returning with the Back button can restore the page with the menu open.
+  window.addEventListener("pageshow", function () { setOpen(false); });
 })();

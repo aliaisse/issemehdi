@@ -2,7 +2,7 @@
 layout: page
 title: "Talks"
 permalink: /talks/
-description: "Conference presentations, invited talks and research presentations by Ali Isse (Mehdi)."
+description: "Conference presentations, invited talks and research presentations by Ali Isse."
 ---
 {% for group in site.data.talks.groups %}
 {%- if group.entries.size > 0 %}

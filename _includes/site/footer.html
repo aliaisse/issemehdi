@@ -1,14 +1,23 @@
 {%- assign profile = site.data.profile -%}
 <footer class="site-footer">
-  <div class="wrap site-footer__inner">
-    <div class="site-footer__id">
-      <p class="site-footer__name">{{ profile.display_name }}</p>
-      <p>Princeton School of Public and International Affairs<br>Princeton University</p>
-      <p><a href="mailto:{{ profile.email }}">{{ profile.email }}</a></p>
+  <div class="wrap">
+    <div class="site-footer__inner">
+      <div>
+        <p class="site-footer__name">{{ profile.name }}</p>
+        <p>{{ profile.position }}<br>Princeton School of Public and International Affairs, Princeton University</p>
+        <p><a href="mailto:{{ profile.email }}">{{ profile.email }}</a></p>
+      </div>
+      <ul class="site-footer__links">
+        {%- for link in site.data.navigation.main %}
+        <li><a href="{{ link.url | relative_url }}">{{ link.title }}</a></li>
+        {%- endfor %}
+        <li><a href="{{ '/talks/' | relative_url }}">Talks</a></li>
+        {%- for link in profile.links %}
+        <li><a href="{{ link.url }}" rel="me noopener">{{ link.label }}</a></li>
+        {%- endfor %}
+      </ul>
     </div>
-    {% include site/contact-links.html class="contact-links contact-links--footer" email="hide" %}
-  </div>
-  <div class="wrap site-footer__meta">
-    <p>&copy; {{ site.time | date: "%Y" }} {{ profile.name }} · Last updated {{ site.time | date: "%B %-d, %Y" }}</p>
+    <p class="site-footer__disclaimer">This is the personal academic website of {{ profile.name }}. It is not an official website of Princeton University, and its content is the author’s own.</p>
+    <p class="site-footer__meta">&copy; {{ site.time | date: "%Y" }} {{ profile.name }} · Last updated {{ site.time | date: "%B %-d, %Y" }}</p>
   </div>
 </footer>

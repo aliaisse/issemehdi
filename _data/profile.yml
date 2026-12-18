@@ -3,8 +3,8 @@
 
 name: "Ali Isse"
 preferred_name: "Mehdi"
-display_name: "Ali Isse (Mehdi)"
-# Other forms of the name, used only in search-engine metadata.
+display_name: "Ali Isse"
+# Other forms of the name. Not currently used: titles and metadata use `name` only.
 name_variants:
   - "Mehdi Isse"
   - "Ali A. Isse"
@@ -22,7 +22,7 @@ interests:
   - "U.S. foreign policy"
 
 photo: "/mehdi.jpg"
-photo_alt: "Portrait of Ali Isse (Mehdi)"
+photo_alt: "Portrait of Ali Isse"
 
 email: "ai9431@princeton.edu"
 cv: "/cv.pdf"

@@ -1,21 +1,13 @@
 /* Print: plain black on white, no navigation or embedded PDF */
 
 @media print {
-  :root {
-    --paper: #fff;
-    --surface: #fff;
-    --ink: #000;
-    --muted: #333;
-    --rule: #bbb;
-    --accent: #000;
-  }
+  :root { --orange: #000; --muted: #333; --rule: #bbb; }
   body { font-size: 11pt; }
   .site-nav,
-  .nav-toggle,
   .skip-link,
   .cv-embed,
-  .contact-links--footer { display: none !important; }
-  .site-footer { background: none; }
+  .site-footer__links { display: none !important; }
+  .site-header { border-top-width: 2px; }
   .page__content a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 0.85em; }
   .entry,
   .course { break-inside: avoid; }
