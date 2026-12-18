@@ -3,6 +3,9 @@ layout: page
 title: "Teaching"
 permalink: /teaching/
 description: "Teaching by Ali Isse at Princeton University and the University of Chicago."
+# Address of this page on the previous aliaisse.com site
+redirect_from:
+  - /Teaching.html
 ---
 {%- assign static_paths = site.static_files | map: "path" -%}
 <ul class="course-list">

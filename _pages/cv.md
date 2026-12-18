@@ -3,6 +3,9 @@ layout: page
 title: "Curriculum Vitae"
 permalink: /cv/
 description: "Curriculum vitae of Ali Isse, Ph.D. candidate in Security Studies & International Relations at Princeton University's School of Public and International Affairs."
+# Address of this page on the previous aliaisse.com site
+redirect_from:
+  - /CV.html
 ---
 {%- assign profile = site.data.profile -%}
 

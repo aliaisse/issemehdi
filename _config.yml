@@ -5,8 +5,8 @@ title_separator: "-"
 name: "Ali Isse"
 description: "Ali Isse is a Ph.D. candidate in Security Studies & International Relations at Princeton University's School of Public and International Affairs, working on nuclear proliferation and counterproliferation, coercive diplomacy, international security, and U.S. foreign policy."
 url: "https://aliaisse.com"
-baseurl: "/issemehdi"
-repository: "aliaisse/issemehdi"
+baseurl: "" # served at the domain root by aliaisse/aliaisse.github.io
+repository: "aliaisse/aliaisse.github.io"
 
 # ---------- Theme ----------
 # The site uses its own layouts (_layouts/default, home, page), includes
@@ -17,7 +17,7 @@ repository: "aliaisse/issemehdi"
 # Used by the feed and by legacy template pages.
 author:
   name: "Ali Isse"
-  avatar: "https://aliaisse.com/issemehdi/mehdi.jpg"
+  avatar: "https://aliaisse.com/mehdi.jpg"
   bio: "Ph.D. Candidate. School of Public and International Affairs. Princeton University"
   location: "Princeton, NJ"
   email: "ai9431@princeton.edu"

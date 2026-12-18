@@ -3,6 +3,7 @@ layout: page
 title: "Research"
 permalink: /research/
 redirect_from:
+  - /Research.html
   - /publications/
 description: "Research by Ali Isse on nuclear proliferation and counterproliferation, coercive diplomacy, and international security: dissertation, forthcoming work, papers under review, and works in progress."
 ---
